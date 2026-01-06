@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Discord</title>
+    <style>
+      .sidebar {
+        background-color: rgb(46, 46, 46);
+        position: fixed;
+        top: 0;
+        left: 0;
+        bottom: 0;
+        width: 70px;
+        padding-top: 10px;
+        display: flex;
+        flex-direction: column;
+      }
+      .info {
+        position: fixed;
+        top: 0;
+        background-color: rgb(80, 80, 80);
+        width: 150px;
+        height: 500px;
+        margin-left: 62px;
+        margin-top: 0px;
+        padding-top: 0px;
+      }
+      .icons {
+        border-radius: 50%;
+        height: 55px;
+        width: 55px;
+        padding-top: 3px;
+        padding-left: 6px;
+        padding-right: 10px;
+      }
+      .info1 {
+        color: white;
+        font-weight: bold;
+        display: flex;
+        display: inline-block;
+        width: 100px;
+        padding-left: 10px;
+        padding-top: 10px;
+
+        line-height: 20px;
+      }
+      .add {
+        color: rgb(194, 194, 194);
+        flex: 1;
+        display: inline-block;
+        margin-left: 0px;
+        font-weight: bold;
+      }
+      .hashtag {
+        color: gray;
+        line-height: 30px;
+        padding-left: 10px;
+      }
+    </style>
+  </head>
+  <body style="height: 2000px">
+    <div class="sidebar">
+      <img class="icons" src="channel-pictures/channel-1.jpeg" />
+      <img class="icons" src="channel-pictures/channel-2.jpeg" />
+      <img class="icons" src="channel-pictures/channel-3.jpeg" />
+    </div>
+    <div class="info">
+      <div>
+        <div class="info1">Info</div>
+        <div class="add">+</div>
+      </div>
+      <div class="hashtag">
+        <div class="new-videos">#new-videos</div>
+        <div class="updates">#updates</div>
+        <div class="faq">#faq</div>
+      </div>
+    </div>
+  </body>
+</html>

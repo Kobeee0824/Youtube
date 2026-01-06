@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Practice</title>
+    <style>
+      .header {
+        flex-direction: row;
+        display: flex;
+        height: 50px;
+        background-color: rgb(149, 86, 207);
+      }
+      .left-section {
+        display: flex;
+        color: white;
+        padding-top: 15px;
+        background-color: rgb(149, 86, 207);
+      }
+      .Home {
+        text-decoration: none;
+        color: white;
+        font-weight: bold;
+        padding-left: 15px;
+        padding-right: 15px;
+      }
+      .Home:hover {
+        cursor: pointer;
+      }
+      .middle-section {
+        flex: 1;
+        display: flex;
+        justify-content: center;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        background-color: rgb(149, 86, 207);
+      }
+      .search-bar {
+        border-radius: 50px;
+        border: none;
+        padding-left: 20px;
+        width: 70%;
+      }
+      .right-section {
+        justify-content: center;
+        display: flex;
+        color: white;
+        padding: 10px;
+        background-color: rgb(149, 86, 207);
+      }
+      .download {
+        background-color: transparent;
+        color: white;
+        border: solid 1.5px white;
+        padding-left: 13px;
+        padding-right: 13px;
+        border-radius: 2px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="header">
+      <div class="left-section">
+        <a href="" class="Home">Home</a>
+      </div>
+      <div class="middle-section">
+        <input class="search-bar" type="textbox" placeholder="Search" />
+      </div>
+      <div class="right-section">
+        <button class="download">Download</button>
+      </div>
+    </div>
+  </body>
+</html>
